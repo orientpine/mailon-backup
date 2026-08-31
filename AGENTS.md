@@ -1,5 +1,7 @@
 # AGENTS.md — 이 프로젝트에서 작업하는 AI 에이전트를 위한 지침
 
+> **Tool-call encoding**: Always write Korean (and other non-ASCII) strings in tool-call parameters as literal UTF-8; never as `\uXXXX` unicode escapes.
+
 **프로젝트명**: mailon-backup (mailon.kr 자동 이메일 백업 + 증분 동기화 시스템)
 **플랫폼**: Windows 10/11
 **언어**: Python 3.13, PowerShell, Batch
